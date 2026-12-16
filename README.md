@@ -80,3 +80,5 @@ At startup call **`get_engine_license_info()`** once (any of the three DLLs). Do
 **If you're wiring this into your own code** — you'll get there. I know you will.
 
 Issues welcome from people who actually integrate — bugs, speed, API friction.
+
+olesha-ai@proton.me
